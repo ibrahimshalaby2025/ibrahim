@@ -1,0 +1,6 @@
+.github/workflows/simulate-ac.yml
+name: Simulate AC and Send to ThingSpeak
+
+on:
+  schedule:
+    - cron: '0 * * * *'  # Runs every hour
